@@ -1,0 +1,78 @@
+.container{
+    display: flex;
+    /* mặc định trục chính là trục ngang */
+    /* flex-direction: column-reverse; */
+    width: 500px;
+    height: 300px;
+    background-color: antiquewhite;
+    flex-wrap: wrap;
+    
+    /* Gap : khoảng */
+    /* gap : 10px; */
+    column-gap: 60px;
+    /* row-gap: 140px; */
+
+    /*  căn chỉnh phần tử */
+    justify-content: space-around;
+    align-content: space-evenly;
+
+    /* align-items: ; */
+}
+
+.item{
+    width: 80px;
+    height: 80px;
+    background-color: brown;
+    color: white;
+    border-radius: 8px;
+    text-align: center;
+    line-height: 80px;
+}
+.color-red{
+    color: red;
+}
+
+.head{
+    background-color: #0f0f0f;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+
+}
+
+#logo{
+    width: 100px;
+    border-radius: 8px;
+}
+#form{
+    display: flex;
+    gap: 10px;
+    flex-basis: 0%;
+    flex-grow: 1;
+    flex-shrink: 1;
+    justify-content: center;
+}
+
+#form input{
+    max-width: 50%;
+    flex-grow: 1;
+    background-color: red;
+}
+#form button{
+    background-color: black;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#form button:hover{
+    background-color: white;
+    color: black;
+    cursor: cell;
+}
+
+#cart-icon{
+    color: blueviolet;
+}
